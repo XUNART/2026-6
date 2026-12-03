@@ -1,0 +1,6 @@
+{
+  "name": "Embers Piano",
+  "description": "Particle-powered grand piano simulator with Embers visual effects, multi-touch mobile and keyboard support, and public-domain classical auto-play performances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
